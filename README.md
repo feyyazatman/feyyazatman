@@ -1,25 +1,34 @@
-<h2> Hey there! I'm feyyaz. <img src="https://github.com/souvikguria98/souvikguria98/blob/master/Hi.gif" width="25"></h2>
-<img align="right" alt="GIF" src="https://raw.githubusercontent.com/devSouvik/devSouvik/master/gif3.gif" width="500"/>
+<h1 align="center">Feyyaz Atman</h1>
 
-<h3> 👨🏻‍💻 About Me </h3>
-
-- 🔭 &nbsp; I’m currently learning Flutter Application Development
-- 🤔 &nbsp; I was learning about Data Analysis,ML and DL before
-- 🎓 &nbsp; Studying Information Systems Engineering.
-- 🌱 &nbsp; Enthusiast in New Technologies and Artificial Intelligence .
-
-
-<h3>🛠 Tech Stack</h3>
-
-- 💻 &nbsp; Python | Dart 
-- 🛢 &nbsp;  SQLServer | Firebase 
-- 🔧 &nbsp; Jupyter Notebook| Android Studio | Visual Studio Code | Git
-
-
-<br>
-
-<h3> 🤝🏻 Connect with Me </h3>
 <p align="center">
-&nbsp; <a href="https://www.linkedin.com/in/feyyaz-atman-5b443a1b1/" target="_blank" rel="noopener noreferrer"><img src="https://img.icons8.com/plasticine/100/000000/linkedin.png" width="50" /></a>
-&nbsp; <a href="mailto:feyyaz.atman.00@gmail.com" target="_blank" rel="noopener noreferrer"><img src="https://img.icons8.com/plasticine/100/000000/gmail.png"  width="50" /></a>
+  <b>Data Engineer & Analytics Specialist</b> · Istanbul<br>
+  Enterprise Data Warehousing · SQL Optimization · Reconciliation Pipelines
+</p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/feyyaz-atman-5b443a1b1/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
+  <a href="mailto:feyyaz.atman.00@gmail.com">
+    <img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email"/>
+  </a>
+</p>
+
+---
+
+### Focus Areas
+- **Data Architecture:** Enterprise Data Warehousing (Inmon / Foundation-EDW), Incremental & Partition-based Loads
+- **Data Engineering:** Apache Airflow, dbt, Python, Jinja-templated SQL
+- **Databases & Performance:** Oracle SQL, Snowflake, Execution Plan Analysis, Query Optimization
+- **Domain:** Insurance Financial Operations (FinOps), General Ledger & Multi-source Reconciliation
+
+### Tech Stack
+
+<p align="left">
+  <img src="https://img.shields.io/badge/Oracle-F80000?style=flat-square&logo=oracle&logoColor=white" alt="Oracle"/>
+  <img src="https://img.shields.io/badge/Snowflake-29B5E8?style=flat-square&logo=snowflake&logoColor=white" alt="Snowflake"/>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/>
+  <img src="https://img.shields.io/badge/Apache%20Airflow-017CEE?style=flat-square&logo=apacheairflow&logoColor=white" alt="Apache Airflow"/>
+  <img src="https://img.shields.io/badge/dbt-FF694B?style=flat-square&logo=dbt&logoColor=white" alt="dbt"/>
+  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git"/>
 </p>
